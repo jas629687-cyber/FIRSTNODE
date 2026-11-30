@@ -15,10 +15,42 @@ app.get("/about", (req, res) => {
     res.send("This application was built by a Node.js beginner!");
 });
 
+//college information
+app.get("/college", (req, res) => {
+    res.json({
+        name: "ABC college",
+        Location: "New York",
+        established: 1990,
+        courses: ["Computer science", "Information Technology",
+            "Electronics", "Mechanical Engineering"
+        ]
+    })
+})
+
+//profile information
+app.get("/profile", (req, res) => {
+    res.json({
+        name: "Jasmine",
+        age: 22,
+        gender: "Female",
+        hobbies: ["Reading", "Traveling", "Cooking"]
+    })
+})
+
+
+//subject information
+app.get("/subject", (req, res) => {
+    res.json({
+        name: "Node.js",
+        description: "A JavaScript runtime built on Chrome's V8 JavaScript engine.",
+        duration: "12 weeks"
+    })
+})
+
 // Student information
 app.get("/student", (req, res) => {
     res.json({
-        name: "Arun",
+        name: "Jasmine",
         course: "Computer Science",
         subject: "Node.js",
         year: 2026
@@ -43,6 +75,6 @@ app.get("/hello/:name", (req, res) => {
 });
 
 // Start server
-app.listen(3000, () => {
+app.listen(3001, () => {
     console.log("My first Node.js server is running!");
 });
